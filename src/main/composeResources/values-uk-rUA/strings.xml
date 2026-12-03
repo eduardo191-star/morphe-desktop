@@ -148,7 +148,7 @@
     <string name="adb_error_run_command">Не вдалося виконати команду: %1$s</string>
     <string name="adb_error_pm_list_packages">pm list packages не вдалося: %1$s</string>
     <string name="adb_status_routing_links">Спрямування посилань на %1$s…</string>
-    <string name="adb_status_restoring_links">Відновлення стандартної обробки посилань…</string>
+    <string name="adb_status_restoring_links">Відновлення типової обробки посилань…</string>
     <string name="adb_status_disabling_links">Вимкнення посилань у %1$s…</string>
     <string name="adb_status_enabling_links">Повторне ввімкнення посилань у %1$s…</string>
     <!-- Version Status (ApkInfoCard & Quick Patch) -->
@@ -442,7 +442,7 @@
     <string name="result_adb_stock_app_not_installed">Оригінальний застосунок %1$s не встановлено на %2$s. Спершу встановіть офіційний застосунок, а потім виконуйте монтування</string>
     <string name="result_adb_mount_version_mismatch">Оригінальний застосунок на %3$s має версію v%1$s, а пропатчений APK - v%2$s. Для root-монтування потрібні однакові версії</string>
     <string name="result_adb_mount_abi_mismatch">Пристрій %3$s має архітектуру %1$s, а APK містить лише [%2$s]. Нативні бібліотеки не зможуть завантажитися</string>
-    <string name="result_link_default_restored">Стандартну обробку посилань відновлено</string>
+    <string name="result_link_default_restored">Типову обробку посилань відновлено</string>
     <string name="result_link_routed_stock_disabled">Посилання перенаправляються в пропатчений застосунок, стандартний застосунок вимкнено</string>
     <string name="result_adb_not_found_hint">ADB не знайдено. Установіть Android SDK Platform Tools, щоб увімкнути пряме встановлення</string>
     <string name="result_adb_section_title">Установлення через ADB</string>
@@ -871,7 +871,7 @@
     <string name="settings_toggle_expert_mode_desc">Повний контроль над вибором і налаштуванням патчів</string>
     <string name="settings_expert_mode_disabled_in_flow">Поверніться на головну, щоб змінити режим</string>
     <string name="settings_toggle_route_links_label">Перенаправляти посилання в пропатчений застосунок</string>
-    <string name="settings_toggle_route_links_desc">Після встановлення через ADB змусити пропатчений застосунок відкривати підтримувані вебпосилання замість браузера або стандартного застосунку</string>
+    <string name="settings_toggle_route_links_desc">Після встановлення через ADB змусити пропатчений застосунок відкривати підтримувані вебпосилання замість браузера або типового застосунку</string>
     <string name="settings_toggle_disable_stock_links_label">Вимкнути посилання стандартного застосунку</string>
     <string name="settings_toggle_disable_stock_links_desc">Також заблокувати відкривання цих посилань оригінальним застосунком (тільки якщо використано патч перейменування та встановлено стандартний застосунок). Це можна скасувати</string>
     <string name="settings_section_signing">Підписування</string>
@@ -955,7 +955,7 @@
     <string name="settings_strip_libs_x86">Intel 32-bit (старі емулятори)</string>
     <!-- Settings - Signing -->
     <string name="settings_signing_desc">Сховище ключів для підпису пропатчених APK</string>
-    <string name="settings_signing_default_keystore">За замовчуванням (автоматично згенероване)</string>
+    <string name="settings_signing_default_keystore">Типове (автоматично згенероване)</string>
     <string name="settings_signing_picker_title">Виберіть сховище ключів</string>
     <string name="settings_signing_not_found">Сховище ключів не знайдено. Патчинг не працюватиме, доки ви не відновите його, виберете інше або скинете налаштування</string>
     <string name="settings_signing_invalid_file_type">Недійсний тип файлу. Очікується: %1$s</string>
