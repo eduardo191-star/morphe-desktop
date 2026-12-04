@@ -1,3 +1,4 @@
+import com.vanniktech.maven.publish.SonatypeHost
 import app.morphe.tasks.GenerateBootstrapConstantsTask
 import com.mikepenz.aboutlibraries.plugin.DuplicateMode
 import com.mikepenz.aboutlibraries.plugin.DuplicateRule
@@ -20,7 +21,7 @@ plugins {
 group = "io.github.eduardo191-star"
 
 mavenPublishing {
-    publishToMavenCentral()
+    publishToMavenCentral(SonatypeHost.CENTRAL_PORTAL)
     signAllPublications()
 
     pom {
