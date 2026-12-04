@@ -19,6 +19,13 @@ plugins {
 
 group = "io.github.eduardo191-star"
 
+// The generated Compose resources package defaults to {group}.{module}.generated.resources;
+// pin it to the original app.morphe namespace so the imports in the sources keep resolving
+// after the publication group changed to io.github.eduardo191-star.
+compose.resources {
+    packageOfResClass = "app.morphe.morphe_desktop"
+}
+
 mavenPublishing {
     publishToMavenCentral()
     signAllPublications()
@@ -134,6 +141,13 @@ tasks {
     }
 
     named("compileKotlin") {
+        dependsOn(generateBootstrapConstants)
+    }
+
+    // sourcesJar packages the source sets, which include the generated bootstrap
+    // directory; declare the dependency or Gradle 9 fails the task with an
+    // implicit-dependency validation error.
+    named("sourcesJar") {
         dependsOn(generateBootstrapConstants)
     }
 
