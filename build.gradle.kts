@@ -63,8 +63,6 @@ repositories {
     mavenLocal()
     mavenCentral()
     google()
-    maven {
-        // A repository must be specified for some reason. "registry" is a dummy.
     mavenCentral()
     // Obtain baksmali/smali from source builds - https://github.com/iBotPeaches/smali
     // Remove when official smali releases come out again.
