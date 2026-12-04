@@ -1,3 +1,12 @@
+## [2.6.4](https://github.com/eduardo191-star/morphe-desktop/compare/v2.6.3...v2.6.4) (2026-12-04)
+
+
+### Bug Fixes
+
+* publish to Central Portal host explicitly (OSSRH default was dead) ([b33001a](https://github.com/eduardo191-star/morphe-desktop/commit/b33001ac0381ca1d5853517b83b6035bb7aa6e86))
+* repair build/publish configuration ([64d05ce](https://github.com/eduardo191-star/morphe-desktop/commit/64d05ce7f906c36e74d71182f2fdef8c516f5b35))
+* repair publishing config (Central Portal API, broken registry blocks) ([bea8fd7](https://github.com/eduardo191-star/morphe-desktop/commit/bea8fd7949a8ce98906df7bd3001bc6c4ea6b98c))
+
 ## [2.6.3](https://github.com/MorpheApp/morphe-desktop/compare/v2.6.2...v2.6.3) (2026-12-03)
 
 
