@@ -1,3 +1,10 @@
+## [2.6.5](https://github.com/eduardo191-star/morphe-desktop/compare/v2.6.4...v2.6.5) (2026-12-04)
+
+
+### Bug Fixes
+
+* round 3 - workflow credentials and build config ([8a05fdf](https://github.com/eduardo191-star/morphe-desktop/commit/8a05fdfe7cbb0d5f52096dc1913c5fedc37cf4af))
+
 ## [2.6.4](https://github.com/eduardo191-star/morphe-desktop/compare/v2.6.3...v2.6.4) (2026-12-04)
 
 
