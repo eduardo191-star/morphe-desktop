@@ -146,9 +146,12 @@ tasks {
 
     // sourcesJar packages the source sets, which include the generated bootstrap
     // directory; declare the dependency or Gradle 9 fails the task with an
-    // implicit-dependency validation error.
-    named("sourcesJar") {
-        dependsOn(generateBootstrapConstants)
+    // implicit-dependency validation error. Matched by name because vanniktech
+    // registers the task lazily (it does not exist at configuration time).
+    configureEach {
+        if (name == "sourcesJar") {
+            dependsOn(generateBootstrapConstants)
+        }
     }
 
     jar {
