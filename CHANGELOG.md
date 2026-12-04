@@ -1,3 +1,11 @@
+## [2.6.6](https://github.com/eduardo191-star/morphe-desktop/compare/v2.6.5...v2.6.6) (2026-12-04)
+
+
+### Bug Fixes
+
+* match sourcesJar lazily, vanniktech registers it after evaluate ([d7a9484](https://github.com/eduardo191-star/morphe-desktop/commit/d7a9484e64b6d4fd35f8f18a2b9a389a6f3f33f5))
+* pin Compose resources package to app.morphe namespace and wire sourcesJar dependency ([4e29cf4](https://github.com/eduardo191-star/morphe-desktop/commit/4e29cf4dc026f20f2f53264a2ee40dcf89c8c394))
+
 ## [2.6.5](https://github.com/eduardo191-star/morphe-desktop/compare/v2.6.4...v2.6.5) (2026-12-04)
 
 
