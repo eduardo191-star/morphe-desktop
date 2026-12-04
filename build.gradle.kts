@@ -14,10 +14,39 @@ plugins {
     id("com.gradleup.shadow")
     application
     `maven-publish`
-    signing
+    id("com.vanniktech.maven.publish") version "0.37.0"
 }
 
-group = "app.morphe"
+group = "io.github.eduardo191-star"
+
+mavenPublishing {
+    publishToMavenCentral()
+    signAllPublications()
+
+    pom {
+        name = "Morphe Desktop"
+        description = "Desktop application of Morphe"
+        url = "https://morphe.software"
+
+        licenses {
+            license {
+                name = "GNU General Public License v3.0"
+                url = "https://www.gnu.org/licenses/gpl-3.0.en.html"
+            }
+        }
+        developers {
+            developer {
+                id = "eduardo191-star"
+                name = "eduardo191-star"
+            }
+        }
+        scm {
+            connection = "scm:git:git://github.com/eduardo191-star/morphe-desktop.git"
+            developerConnection = "scm:git:git@github.com:eduardo191-star/morphe-desktop.git"
+            url = "https://github.com/eduardo191-star/morphe-desktop"
+        }
+    }
+}
 
 kotlin {
     jvmToolchain(21)
@@ -329,16 +358,4 @@ publishing {
     repositories {
         mavenLocal()
     }
-
-    publications {
-        create<MavenPublication>("morphe-desktop-publication") {
-            from(components["java"])
-        }
-    }
-}
-
-signing {
-    useGpgCmd()
-
-    sign(publishing.publications["morphe-desktop-publication"])
 }
